@@ -1,4 +1,4 @@
----
+adb shell /data/app/~~6ToI5Ef3IfABBSy8FZgKOQ==/moe.shizuku.privileged.api-I4mewt0ynMmT4g5be9HIHA==/lib/arm64/libshizuku.so---
 manufacturer: 
     - realme
 

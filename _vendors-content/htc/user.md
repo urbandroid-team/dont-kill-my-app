@@ -1,4 +1,5 @@
----
+--- seguimiento a la cabeza 98%💀 fre fire max
+
 manufacturer:
     - htc
 
